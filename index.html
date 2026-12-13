@@ -182,7 +182,7 @@
         .tone-emerald { --tone: var(--emerald); }
 
         /* Filtre sekmeleri */
-        .tabs { display: flex; gap: 4px; padding: 4px; border-radius: 13px; background: var(--card); border: 1px solid var(--border); }
+        .tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 4px; border-radius: 13px; background: var(--card); border: 1px solid var(--border); }
         .tab { padding: 7px 13px; border-radius: 9px; font-size: .78rem; font-weight: 600; color: var(--muted); transition: color .2s, background-color .2s; }
         .tab:hover { color: var(--text); }
         .tab.active { background: var(--accent-strong); color: #fff; }
@@ -338,28 +338,95 @@
                     <div>
                         <div class="eyebrow">Çalışmalar</div>
                         <h2>Projeler & İçerikler</h2>
-                        <p class="section-sub">Geliştirdiğim web araçları, içerik projelerim ve dijital çalışmalarım.</p>
+                        <p class="section-sub">Geliştirdiğim iş araçları, finans analizleri, tasarımlar ve içerik projelerim.</p>
                     </div>
                     <div class="tabs" role="tablist" aria-label="Proje filtresi">
                         <button class="tab active" data-category="all">Tümü</button>
-                        <button class="tab" data-category="web">Web Araçları</button>
+                        <button class="tab" data-category="work">İş Araçları</button>
+                        <button class="tab" data-category="finance">Finans</button>
+                        <button class="tab" data-category="design">Tasarım</button>
                         <button class="tab" data-category="content">İçerik</button>
                     </div>
                 </div>
 
                 <div class="grid-3">
-                    <div class="card project-card reveal" data-category="web">
+                    <div class="card project-card reveal" data-category="work">
                         <div>
                             <div class="card-top">
-                                <span class="card-icon"><i class="fa-solid fa-code"></i></span>
-                                <span class="tag">Web Aracı</span>
+                                <span class="card-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></span>
+                                <span class="tag">İş Aracı</span>
                             </div>
-                            <h3>Yönetim ve Takip Panoları</h3>
-                            <p>Günlük operasyonları ve süreçleri hızlandırmak için tasarlanmış minimalist web tabanlı panolar.</p>
+                            <h3>Kayıp Takibi</h3>
+                            <p>Mağaza kayıplarını izlemek için hazırladığım, günlük kontrol listesi de içeren takip uygulaması.</p>
                         </div>
-                        <div class="card-foot"><span>Aktif Kullanımda</span></div>
+                        <div class="card-foot"><span>Web Uygulaması</span></div>
                     </div>
-
+                    <div class="card project-card tone-emerald reveal" data-category="work">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-boxes-stacked"></i></span>
+                                <span class="tag">İş Aracı</span>
+                            </div>
+                            <h3>Stok Takviye Takip</h3>
+                            <p>Stok takviye sürecini tek ekrandan izlemeyi sağlayan takip panosu.</p>
+                        </div>
+                        <div class="card-foot"><span>Demo Aşamasında</span></div>
+                    </div>
+                    <div class="card project-card tone-amber reveal" data-category="work">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-trophy"></i></span>
+                                <span class="tag">İş Aracı</span>
+                            </div>
+                            <h3>Ödül Yolu 2028</h3>
+                            <p>2028 ödül töreni hedefine giden yolu adım adım izlemek için hazırladığım plan ve takip sayfası.</p>
+                        </div>
+                        <div class="card-foot"><span>Planlama Panosu</span></div>
+                    </div>
+                    <div class="card project-card reveal" data-category="finance">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-chart-column"></i></span>
+                                <span class="tag">Finans</span>
+                            </div>
+                            <h3>S&P 500 Backtest Terminali</h3>
+                            <p>S&P 500 üzerinde EMA 8/55 kesişim stratejisini geçmiş verilerle sınayan analiz terminali.</p>
+                        </div>
+                        <div class="card-foot"><span>Analiz Terminali</span></div>
+                    </div>
+                    <a href="#tools" class="card project-card tone-amber reveal" data-category="finance">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-chart-line"></i></span>
+                                <span class="tag">Finans</span>
+                            </div>
+                            <h3>Özel Hesaplama Araçları</h3>
+                            <p>Finansal oranlar, marjlar ve anlık istatistikler hesaplamak için geliştirilmiş pratik formlar.</p>
+                        </div>
+                        <div class="card-foot"><span>Canlı Araç</span><i class="fa-solid fa-arrow-right"></i></div>
+                    </a>
+                    <div class="card project-card tone-rose reveal" data-category="design">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-sun"></i></span>
+                                <span class="tag">Tasarım</span>
+                            </div>
+                            <h3>Kasım Kapanışı</h3>
+                            <p>Kaydırdıkça ilerleyen Ege gün batımı sahnesiyle anlatılan ay kapanış hikâyesi.</p>
+                        </div>
+                        <div class="card-foot"><span>Etkileşimli Sayfa</span></div>
+                    </div>
+                    <div class="card project-card reveal" data-category="design">
+                        <div>
+                            <div class="card-top">
+                                <span class="card-icon"><i class="fa-solid fa-palette"></i></span>
+                                <span class="tag">Tasarım</span>
+                            </div>
+                            <h3>Afiş ve Rehber Tasarımları</h3>
+                            <p>Bilgilendirme afişleri, kullanım rehberleri ve paylaşım görselleri.</p>
+                        </div>
+                        <div class="card-foot"><span>Görsel Tasarım</span></div>
+                    </div>
                     <a href="https://youtube.com/@hastudiotv1" target="_blank" rel="noopener" class="card project-card tone-rose reveal" data-category="content">
                         <div>
                             <div class="card-top">
@@ -370,18 +437,6 @@
                             <p>Oyun, içerik üretimi ve çeşitli medya projelerimi paylaştığım, dijital dünyadaki video içerik alanım.</p>
                         </div>
                         <div class="card-foot"><span>Kanala Git</span><i class="fa-solid fa-arrow-right"></i></div>
-                    </a>
-
-                    <a href="#tools" class="card project-card tone-amber reveal" data-category="web">
-                        <div>
-                            <div class="card-top">
-                                <span class="card-icon"><i class="fa-solid fa-chart-line"></i></span>
-                                <span class="tag">Analiz</span>
-                            </div>
-                            <h3>Özel Hesaplama Araçları</h3>
-                            <p>Finansal oranlar, marjlar ve anlık istatistikler hesaplamak için geliştirilmiş pratik formlar.</p>
-                        </div>
-                        <div class="card-foot"><span>Canlı Araç</span><i class="fa-solid fa-arrow-right"></i></div>
                     </a>
                 </div>
             </section>
