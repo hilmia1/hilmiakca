@@ -1,5 +1,5 @@
 // Önce ağdan dener (site güncel kalır), bağlantı yoksa son kaydedilen sayfayı gösterir.
-const CACHE = 'hilmiakca-v1';
+const CACHE = 'hilmiakca-v2';
 
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (event) => {
